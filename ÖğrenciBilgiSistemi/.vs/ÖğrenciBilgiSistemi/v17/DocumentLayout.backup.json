@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|c:\\users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\advanced programming\\f\u0130nal \u00F6dev 2\\\u00F6\u011Frencibilgisistemi\\\u00F6\u011Frencibilgisistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00F6\u011Frencibilgisistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00F6\u011Frencibilgisistemi\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00F6\u011Frencibilgisistemi\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00F6\u011Frencibilgisistemi\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00F6\u011Frencibilgisistemi\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F49E9CA8-0A94-43A0-A7A5-96F2B5328755}|\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi.csproj|solutionrelative:\u00F6\u011Frencibilgisistemi\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 84,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AboutForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs [Design]",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T13:50:30.925Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AboutForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.Designer.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.Designer.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.Designer.cs",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.Designer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T13:54:55.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AboutForm.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\AboutForm.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T14:02:54.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.Designer.cs",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\Form1.Designer.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAIwLoBAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:59:58.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.cs [Design]",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:48:38.685Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "RelativeDocumentMoniker": "\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "ToolTip": "C:\\Users\\hp\\desktop\\3.s\u0131n\u0131f_bahar_d\u00F6nemi\\Advanced Programming\\f\u0130NAL \u00F6DEV 2\\\u00D6\u011FrenciBilgiSistemi\\\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "RelativeToolTip": "\u00D6\u011FrenciBilgiSistemi\\Form1.cs",
+              "ViewState": "AgIAAMcBAAAAAAAAAAAkwKgBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T12:59:48.036Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
